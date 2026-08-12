@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<network-security-config>
+    <!--
+      Shlyuz odatda lokal tarmoqdagi serverga (http://192.168.x.x:8000)
+      ulanadi. Android 9+ shifrlanmagan HTTP'ni bloklaydi, shuning uchun
+      uni ataylab ochamiz.
+
+      Serverni internetga chiqarsangiz HTTPS ishlating va bu faylni
+      o'chiring. Aks holda qurilma tokeni ochiq matnda uzatiladi.
+    -->
+    <base-config cleartextTrafficPermitted="true">
+        <trust-anchors>
+            <certificates src="system" />
+        </trust-anchors>
+    </base-config>
+</network-security-config>

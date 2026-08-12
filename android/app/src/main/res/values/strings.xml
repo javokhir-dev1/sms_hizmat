@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">SMS Gateway</string>
+
+    <string name="label_server_url">Server manzili</string>
+    <string name="hint_server_url">http://192.168.1.10:8000</string>
+    <string name="label_token">Qurilma tokeni</string>
+    <string name="hint_token">dv_...</string>
+    <string name="label_log">Jurnal</string>
+
+    <string name="btn_test">Ulanishni tekshirish</string>
+    <string name="btn_start">Ishga tushirish</string>
+    <string name="btn_stop">To\'xtatish</string>
+    <string name="btn_battery">Batareya cheklovini olib tashlash</string>
+
+    <string name="status_running">Holat: ishlayapti</string>
+    <string name="status_stopped">Holat: to\'xtatilgan</string>
+
+    <string name="err_fill_fields">Server manzili va tokenni kiriting</string>
+    <string name="err_sms_permission">SMS yuborish ruxsati berilmadi</string>
+    <string name="msg_battery_already">Batareya cheklovi allaqachon olib tashlangan</string>
+</resources>

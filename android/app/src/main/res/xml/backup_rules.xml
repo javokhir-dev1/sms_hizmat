@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Qurilma tokeni bulutga zaxiralanmasligi kerak -->
+<data-extraction-rules>
+    <cloud-backup>
+        <exclude domain="sharedpref" path="sms_gateway.xml" />
+    </cloud-backup>
+    <device-transfer>
+        <exclude domain="sharedpref" path="sms_gateway.xml" />
+    </device-transfer>
+</data-extraction-rules>

@@ -1,0 +1,6 @@
+fastapi>=0.118
+uvicorn[standard]>=0.35
+sqlalchemy>=2.0.40
+pydantic>=2.12
+pydantic-settings>=2.8
+python-dotenv>=1.0
